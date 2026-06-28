@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chácara Urbana - Vale Verde - Urban House</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: #f8f6f2; color: #333; }
+        .navbar-header { background-color: #d4bc79; padding: 15px 20px; border-bottom: 1px solid #dcd1b5; }
+        .header-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .logo-area { display: flex; align-items: center; gap: 10px; }
+        .logo-img { height: 40px; }
+        .logo-texto { font-size: 1.3rem; font-weight: bold; color: #000000; }
+        .menu-navegacao a { color: #000000; text-decoration: none; font-weight: bold; font-size: 1rem; }
+        .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    min-height: calc(100vh - 220px);
+}
+        .detalhes-flex { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; margin-top: 20px; }
+        .detalhes-imagem { flex: 1 1 500px; max-width: 100%; }
+        .detalhes-info { flex: 1 1 450px; max-width: 100%; }
+        .foto-principal { width: 100%; height: auto; max-height: 450px; object-fit: cover; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin-bottom: 15px; }
+        .galeria-miniaturas { display: flex; gap: 12px; }
+        .galeria-miniaturas img { flex: 1; height: 80px; object-fit: cover; border-radius: 6px; cursor: pointer; border: 2px solid transparent; }
+        .galeria-miniaturas img:hover { border-color: #284b43; }
+        .tag-detalhe { display: inline-block; padding: 6px 14px; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; border-radius: 4px; margin-bottom: 15px; color: #fff; }
+        .tag-rustico { background-color: #6c757d; }
+        .titulo-detalhe { font-size: 2.2rem; color: #333; margin-bottom: 10px; }
+        .localizacao-detalhe { font-size: 1.05rem; color: #666; margin-bottom: 15px; }
+        .preco-grande { font-size: 2.6rem; color: #284b43; font-weight: 700; margin: 20px 0; }
+        .divisor-detalhe { border: 0; border-top: 1px solid #dcd1b5; margin: 20px 0; }
+        .subtitulo-detalhe { font-size: 1.2rem; color: #333; margin-bottom: 10px; }
+        .descricao-longa { font-size: 1rem; line-height: 1.6; color: #555; margin-bottom: 30px; }
+        .btn-whats { display: block; width: 100%; background-color: #198754; color: #fff; text-align: center; padding: 15px; font-size: 1.1rem; font-weight: bold; text-decoration: none; border-radius: 6px; }
+        footer { background-color: #284b43; color: #fff; text-align: center; padding: 30px 20px; margin-top: 40px; }
+        @media (max-width: 768px) {
+
+    .header-container{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .logo-area{
+        justify-content: center;
+    }
+
+    .menu-navegacao{
+        margin-top: 10px;
+    }
+
+    .detalhes-flex{
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .detalhes-imagem,
+    .detalhes-info{
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .foto-principal{
+        width: 100%;
+        display: block;
+        margin: 0 auto 15px;
+    }
+
+    .galeria-miniaturas{
+        justify-content: center;
+    }
+
+    .titulo-detalhe{
+        font-size: 1.8rem;
+    }
+
+    .preco-grande{
+        font-size: 2rem;
+    }
+}
+    </style>
+</head>
+<body>
+    <header class="navbar-header">
+        <div class="header-container">
+            <a href="index.html" class="logo-area" style="text-decoration: none;">
+                <img src="img/logo.png" alt="Urban House Logo" class="logo-img">
+                <span class="logo-texto">URBAN HOUSE</span>
+            </a>
+            <nav class="menu-navegacao"><a href="index.html">← Voltar ao Catálogo</a></nav>
+        </div>
+    </header>
+    <main class="container pagina-detalhes">
+        <div class="detalhes-flex">
+            <div class="detalhes-imagem">
+                <img src="img/casa5_fachada.jpg.jpg" alt="Chácara Urbana" class="foto-principal">
+                <div class="galeria-miniaturas">
+                    <img src="img/casa5_banheiro.jpg.jpg" alt="Foto 1">
+                    <img src="img/casa5_quarto.jpg.jpg" alt="Foto 2">
+                    <img src="img/casa5_quintal.jpg.jpg" alt="Foto 3">
+                    <img src="img/casa5_cozinha.jpg.jpg" alt="Foto 4">
+                </div>
+            </div>
+            <div class="detalhes-info">
+                <span class="tag-detalhe tag-rustico">Rústico</span>
+                <h1 class="titulo-detalhe">Chácara Urbana - Vale Verde</h1>
+                <p class="localizacao-detalhe">📍 O aconchego do campo dentro da cidade</p>
+                <h2 class="preco-grande">R$ 600.000,00</h2>
+                <hr class="divisor-detalhe">
+                <h3 class="subtitulo-detalhe">Descrição Completa:</h3>
+                <p class="descricao-longa">Imóvel único unindo a paz rural com a acessibilidade urbana. Conta com acabamentos e pilares em madeira de lei, salas amplas, lareira aconchegante, cozinha espaçosa e um belíssimo quintal gramado repleto de área verde.</p>
+                <div class="botoes-acao">
+                    <a href="https://wa.me/556195888826" target="_blank" class="btn-whats">Tenho Interesse / Chamar no WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer><p>© 2026 Urban House Imobiliária. Todos os direitos reservados.</p></footer>
+</body>
+</html>
